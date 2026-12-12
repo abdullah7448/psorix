@@ -115,7 +115,7 @@
   <div class="wrap">
     <a class="nav-brand" href="{{ url('/') }}" aria-label="Psorix">
       <img src="{{ $logo }}" alt="Psorix" width="110" height="40">
-      <small>A HEDAAYA <b>BRAND</b></small>
+      <!-- <small>A HEDAAYA <b>BRAND</b></small> -->
     </a>
     <a href="#order" class="nav-cta" data-order-cta="header">অর্ডার করুন</a>
   </div>
@@ -138,9 +138,9 @@
     <a href="#order" class="btn-cta" data-order-cta="hero">এখনই অর্ডার করুন {!! $arrow !!}</a>
     <p class="micro">ক্যাশ অন ডেলিভারি · {{ $delivery > 0 ? 'সারা দেশে হোম ডেলিভারি' : 'ফ্রি হোম ডেলিভারি' }} · মানি ব্যাক গ্যারান্টি</p>
   </div>
-  <ol class="journey" aria-label="লজ্জা থেকে আত্মবিশ্বাস">
+  <!-- <ol class="journey" aria-label="লজ্জা থেকে আত্মবিশ্বাস">
     <li class="on">লজ্জা</li><li>জাগরণ</li><li>যত্ন</li><li>আত্মবিশ্বাস</li>
-  </ol>
+  </ol> -->
 </section>
 
 {{-- ── ০১ সমস্যা ও সহমর্মিতা ─────────────────────────────────── --}}
